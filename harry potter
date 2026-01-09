@@ -1,0 +1,44 @@
+# sorting hat 💖
+g=0
+r=0
+h=0
+s=0
+print('Q1: do u like dawn or dusk?\n 1. Dawn \n 2. Dusk')
+answer=int(input('enter your answer (1-2):'))
+if answer==1:
+  g+=1
+  r+=1
+elif answer==2:
+  h+=1
+  s+=1
+else :
+  print('wrong answer.')
+print(' Q2. When I’m dead, I want people to remember me as:\n 1. The Good\n 2. The Great\n 3. The Wise\n 4. The Bold')
+answer=int(input('enter your answer(0-4):'))
+if answer==1:
+  h+=2
+elif answer ==2:
+  s+=2
+elif answer==3:
+  r+=2
+elif answer==4:
+  g+=2
+else:
+  print('wrong answer.')
+print('Q3. Which kind of instrument most pleases your ear?\n 1. The violin \n 2. The trumpet \n 3. The piano\n 4. The drum') 
+answer=int(input('enter a answer (0-4): '))
+if answer==1:
+  s+=4
+elif answer==2:
+  h+=4
+elif answer==3:
+  r+=4
+elif answer ==4:
+  g+=4
+else:
+  print('wrong answer.')
+
+print('The total house points of Gryffindor is '+str(g))
+print('The total house points of Ravenclaw is '+str(r))
+print('The total house points of Hufflepuff is '+str(h))
+print('the total house points of slytherin is '+str(s))
